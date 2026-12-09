@@ -5,9 +5,9 @@
 <!-- Profile Section -->
 <div class="row mt-3">
   <div class="col-sm-3">
-    <img src="{{ '/assets/prof_pic.png' | relative_url }}"
+    <img src="{{ '/assets/prof_pic.jpeg' | relative_url }}"
          class="img-fluid rounded-lg mb-2"
-         style="max-width: 150px;"
+         style="max-width: 180px;"
          alt="Profile pic">
   </div>
 
@@ -20,15 +20,15 @@
       {% endif %}
     </h2>
 
-    <!-- <h5>
+    <p style="color: gray;">
       {% if page.lang == "ja" %}
         {{ site.data.about.ja.title }}
       {% else %}
         {{ site.data.about.en.title }}
       {% endif %}
-    </h5>
+    </p>
 
-    <h6>
+    <!--<h6>
       {% if page.lang == "ja" %}
         {{ site.data.about.ja.location }}
       {% else %}
